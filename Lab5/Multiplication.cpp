@@ -4,11 +4,9 @@
 using namespace std;
 int main()
 {
-    int number1, number2, userAnswer, actualAnswer, count=0;
+    int number1, number2, userAnswer, actualAnswer;
     char choice;
     do{srand(time(0));
-    if (count>=1)
-    cout<<endl;
     
     number1 =rand()% 10 + 1;
     number2 = rand()% 10 +1 ;
@@ -24,7 +22,7 @@ int main()
         cout<<"The correct answer is "<<actualAnswer;
         
     cout<< "\n Do you want to continue?(Y|N) :";
-    count ++;
+   
     cin>> choice;} while (choice =='Y'|| choice == 'y');
         
     return 0;
